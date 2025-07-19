@@ -3,7 +3,7 @@
 ## Contents
 1. [Overview](#overview)
 2. [Tech Stack](#tech-stack)
-3. [API](#API)
+3. [API](#Api)
 4. [Project Structure](#project-structure)
 5. [Core Components](#core-components)
 
