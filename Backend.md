@@ -3,7 +3,7 @@
 ## Contents
 1. [Overview](#overview)
 2. [Tech Stack](#tech-stack)
-3. [API](#Api)
+3. [Api](#Api)
 4. [Project Structure](#project-structure)
 5. [Core Components](#core-components)
 
@@ -20,7 +20,7 @@ The backend is built on `Django` and is organized in a standard Django project s
 
 (See requirements.txt for further dependencies)
 
-## API
+## Api
 
 ### Authentication Endpoints
 | Endpoint | Method | Description | Request Body | Response |
