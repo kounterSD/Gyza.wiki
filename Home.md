@@ -16,6 +16,16 @@ becomes a vessel for secret expression.
 
 The glyph is extremely secure since the secret is never stored on the database.
 
+<div style="display: flex; justify-content: space-between;">
+  <img src="images/landing.png" alt="Description 1" width="300">
+  <img src="images/explore.png" alt="Description 2" width="300">
+</div>
+<br />
+<div style="display: flex; justify-content: space-between;">
+    <img src="images/create.png" alt="Description 3" width="300">
+    <img src="images/detail.png" alt="Description 3" width="300">
+</div>
+
 ## Quick Links
 - [Backend Documentation](Backend)
 - [Frontend Documentation](Frontend)
