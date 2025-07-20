@@ -29,6 +29,7 @@ The glyph is extremely secure since the secret is never stored on the database.
 ## Quick Links
 - [Backend Documentation](Backend)
 - [Frontend Documentation](Frontend)
+- [Gyza-Core Documentation](Gyza_core.md)
 
 ## Getting Started
 1. [Installation Guide](Installation)
