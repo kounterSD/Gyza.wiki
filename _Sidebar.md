@@ -3,16 +3,17 @@
 ### 🚀 Getting Started
 - [Home](Home)
 - [Installation Guide](Installation)
+- [Reflection](Reflection)
 
 ### 📱 Frontend
 - [Frontend Overview](Frontend)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Core Components](#core-components)
+- [Tech Stack](Frontend#tech-stack)
+- [Project Structure](Frontend#project-structure)
+- [Core Components](Frontend#core-components)
 
 ### 🔧 Backend
 - [Backend Overview](Backend)
-- [Tech Stack](#tech-stack)
-- [API Documentation](#Api)
-- [Project Structure](#project-structure)
-- [Core Components](#core-components)
+- [Tech Stack](Backend#tech-stack)
+- [API Documentation](Backend#Api)
+- [Project Structure](Backend#project-structure)
+- [Core Components](Backend#core-components)
